@@ -12,7 +12,7 @@
 
 ## 🚀 Sobre mim
 
-Desenvolvedor focado em **backend**, com experiência na construção de APIs robustas, integrações e soluções orientadas a dados.
+Experiência com JS e NODE. Além disso, já trabalhei com GO e Python. Me interesso por desenvolvimento backend e computação de baixo nível.
 
 - 🔭 Atualmente trabalhando em projetos com **Node.js** e **TypeScript**
 - 🌱 Aprofundando conhecimentos em arquitetura de software e JavaScript
@@ -37,11 +37,6 @@ Desenvolvedor focado em **backend**, com experiência na construção de APIs ro
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=FeMolz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FeMolz&layout=compact&theme=tokyonight&langs_count=8"/>
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=FeMolz&theme=tokyonight&date_format=M%20j%5B%2C%20Y%5D" alt="GitHub Streak"/>
 </p>
 
@@ -56,10 +51,12 @@ Desenvolvedor focado em **backend**, com experiência na construção de APIs ro
 
 | Projeto                                            | Descrição                                          | Stack               |
 | -------------------------------------------------- | -------------------------------------------------- | ------------------- |
-| [SPA_LIVROS](https://github.com/FeMolz/SPA_LIVROS) | Sistema de cadastramento e monitoramento de livros | Node · JS · MongoDB |
+| [BIBLIOTECA](https://github.com/FeMolz/SPA_LIVROS) | Sistema de cadastramento e monitoramento de livros | Node · JS · MongoDB |
+| [OPENLIB](https://github.com/FeMolz/biblioteca-cli)| CLI para cadastramento e monitoramento de livros   | Node · JS           | 
+| [YAHTZEE](https://github.com/FeMolz/yahtzee-general-poo)| Yahtzee multiplayer de terminal               | Node · JS · socket-client |
+| [R-COMPILER](https://github.com/FeMolz/r-compiler) | Compilador que valida algumas estruturas da linguagem R | Node · Python  | 
 
 
 ---
 
-**Obrigado pela visita!** ⭐
 
